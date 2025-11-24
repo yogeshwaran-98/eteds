@@ -1,0 +1,5 @@
+ Validation status :False 
+Missing columns in CSV : 0 - set()
+                              Extra columns: 1 - {'Checl'}
+                              CSV duplicates: []
+                              Schema duplicates: []

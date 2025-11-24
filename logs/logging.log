@@ -1,0 +1,267 @@
+[2025-11-23 11:20:08,317: INFO: main: Welcome to eteds]
+[2025-11-23 15:34:03,021: INFO: common: yaml_file:config\config.yaml loaded successfully]
+[2025-11-23 15:34:38,756: INFO: common: yaml_file:config\config.yaml loaded successfully]
+[2025-11-23 15:36:35,688: INFO: common: yaml_file:config\config.yaml loaded successfully]
+[2025-11-23 15:36:35,690: INFO: common: yaml_file:params.yaml loaded successfully]
+[2025-11-23 15:36:35,692: INFO: common: yaml_file:schema.yaml loaded successfully]
+[2025-11-23 15:37:19,606: INFO: common: yaml_file:config\config.yaml loaded successfully]
+[2025-11-23 15:37:19,606: INFO: common: yaml_file:params.yaml loaded successfully]
+[2025-11-23 15:37:19,621: INFO: common: yaml_file:schema.yaml loaded successfully]
+[2025-11-23 15:38:18,834: INFO: common: yaml_file:config\config.yaml loaded successfully]
+[2025-11-23 15:38:18,836: INFO: common: yaml_file:params.yaml loaded successfully]
+[2025-11-23 15:38:18,838: INFO: common: yaml_file:schema.yaml loaded successfully]
+[2025-11-23 15:39:47,704: INFO: common: yaml_file:config\config.yaml loaded successfully]
+[2025-11-23 15:39:47,707: INFO: common: yaml_file:params.yaml loaded successfully]
+[2025-11-23 15:39:47,709: INFO: common: yaml_file:schema.yaml loaded successfully]
+[2025-11-23 15:40:27,635: INFO: common: yaml_file:config\config.yaml loaded successfully]
+[2025-11-23 15:40:27,638: INFO: common: yaml_file:params.yaml loaded successfully]
+[2025-11-23 15:40:27,640: INFO: common: yaml_file:schema.yaml loaded successfully]
+[2025-11-23 15:41:06,531: INFO: common: yaml_file:config\config.yaml loaded successfully]
+[2025-11-23 15:41:06,534: INFO: common: yaml_file:params.yaml loaded successfully]
+[2025-11-23 15:41:06,536: INFO: common: yaml_file:schema.yaml loaded successfully]
+[2025-11-23 15:42:03,398: INFO: common: yaml_file:config\config.yaml loaded successfully]
+[2025-11-23 15:42:03,401: INFO: common: yaml_file:params.yaml loaded successfully]
+[2025-11-23 15:42:03,402: INFO: common: yaml_file:schema.yaml loaded successfully]
+[2025-11-23 15:45:45,442: INFO: common: yaml_file:config\config.yaml loaded successfully]
+[2025-11-23 15:45:45,444: INFO: common: yaml_file:params.yaml loaded successfully]
+[2025-11-23 15:45:45,446: INFO: common: yaml_file:schema.yaml loaded successfully]
+[2025-11-23 15:45:45,448: INFO: common: created directory at: artifacts]
+[2025-11-23 15:45:45,449: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-11-23 15:46:23,994: INFO: common: yaml_file:config\config.yaml loaded successfully]
+[2025-11-23 15:46:23,996: INFO: common: yaml_file:params.yaml loaded successfully]
+[2025-11-23 15:46:23,998: INFO: common: yaml_file:schema.yaml loaded successfully]
+[2025-11-23 15:46:23,999: INFO: common: created directory at: artifacts]
+[2025-11-23 15:46:24,001: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-11-23 15:46:24,793: INFO: 3665128453: artifacts/data_ingestion/data.zip download! with following info: 
+Connection: close
+Content-Length: 23329
+Cache-Control: max-age=300
+Content-Security-Policy: default-src 'none'; style-src 'unsafe-inline'; sandbox
+Content-Type: application/zip
+ETag: "c69888a4ae59bc5a893392785a938ccd4937981c06ba8a9d6a21aa52b4ab5b6e"
+Strict-Transport-Security: max-age=31536000
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-XSS-Protection: 1; mode=block
+X-GitHub-Request-Id: 2745:154D8B:427A56:79CB6A:6922DEF7
+Accept-Ranges: bytes
+Date: Sun, 23 Nov 2025 10:16:24 GMT
+Via: 1.1 varnish
+X-Served-By: cache-maa10240-MAA
+X-Cache: MISS
+X-Cache-Hits: 0
+X-Timer: S1763892985.553335,VS0,VE225
+Vary: Authorization,Accept-Encoding
+Access-Control-Allow-Origin: *
+Cross-Origin-Resource-Policy: cross-origin
+X-Fastly-Request-ID: 4b2ce4f15379d53c4e537a26ac73648d042d6f0b
+Expires: Sun, 23 Nov 2025 10:21:24 GMT
+Source-Age: 0
+
+]
+[2025-11-23 21:34:57,798: INFO: main: DATA INGESTION STAGE started]
+[2025-11-23 21:34:57,809: INFO: common: yaml_file:config\config.yaml loaded successfully]
+[2025-11-23 21:34:57,809: INFO: common: yaml_file:params.yaml loaded successfully]
+[2025-11-23 21:34:57,809: INFO: common: yaml_file:schema.yaml loaded successfully]
+[2025-11-23 21:34:57,809: INFO: common: created directory at: artifacts]
+[2025-11-23 21:34:57,809: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-11-23 21:34:58,569: INFO: data_ingestion: artifacts/data_ingestion/data.zip download! with following info: 
+Connection: close
+Content-Length: 23329
+Cache-Control: max-age=300
+Content-Security-Policy: default-src 'none'; style-src 'unsafe-inline'; sandbox
+Content-Type: application/zip
+ETag: "c69888a4ae59bc5a893392785a938ccd4937981c06ba8a9d6a21aa52b4ab5b6e"
+Strict-Transport-Security: max-age=31536000
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-XSS-Protection: 1; mode=block
+X-GitHub-Request-Id: 766B:2B1C5F:516762:91101D:692330AA
+Accept-Ranges: bytes
+Date: Sun, 23 Nov 2025 16:04:58 GMT
+Via: 1.1 varnish
+X-Served-By: cache-maa10230-MAA
+X-Cache: MISS
+X-Cache-Hits: 0
+X-Timer: S1763913898.333459,VS0,VE269
+Vary: Authorization,Accept-Encoding
+Access-Control-Allow-Origin: *
+Cross-Origin-Resource-Policy: cross-origin
+X-Fastly-Request-ID: 742c2e4e9f0248809a41e3136a53d6f57494a37b
+Expires: Sun, 23 Nov 2025 16:09:58 GMT
+Source-Age: 0
+
+]
+[2025-11-23 21:34:58,589: INFO: main: DATA INGESTION STAGE ended]
+[2025-11-24 09:00:35,180: INFO: common: yaml_file:config\config.yaml loaded successfully]
+[2025-11-24 09:00:35,204: INFO: common: yaml_file:params.yaml loaded successfully]
+[2025-11-24 09:00:35,210: INFO: common: yaml_file:schema.yaml loaded successfully]
+[2025-11-24 09:00:35,213: INFO: common: created directory at: artifacts]
+[2025-11-24 09:00:35,220: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-11-24 09:02:31,917: INFO: common: yaml_file:config\config.yaml loaded successfully]
+[2025-11-24 09:02:31,923: INFO: common: yaml_file:params.yaml loaded successfully]
+[2025-11-24 09:02:31,929: INFO: common: yaml_file:schema.yaml loaded successfully]
+[2025-11-24 09:02:31,934: INFO: common: created directory at: artifacts]
+[2025-11-24 09:02:31,937: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-11-24 09:04:23,889: INFO: common: yaml_file:config\config.yaml loaded successfully]
+[2025-11-24 09:04:23,893: INFO: common: yaml_file:params.yaml loaded successfully]
+[2025-11-24 09:04:23,900: INFO: common: yaml_file:schema.yaml loaded successfully]
+[2025-11-24 09:04:23,900: INFO: common: created directory at: artifacts]
+[2025-11-24 09:04:23,907: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-11-24 09:06:04,445: INFO: common: yaml_file:config\config.yaml loaded successfully]
+[2025-11-24 09:06:04,451: INFO: common: yaml_file:params.yaml loaded successfully]
+[2025-11-24 09:06:04,455: INFO: common: yaml_file:schema.yaml loaded successfully]
+[2025-11-24 09:06:04,455: INFO: common: created directory at: artifacts]
+[2025-11-24 09:06:04,463: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-11-24 09:07:24,392: INFO: common: yaml_file:config\config.yaml loaded successfully]
+[2025-11-24 09:07:24,396: INFO: common: yaml_file:params.yaml loaded successfully]
+[2025-11-24 09:07:24,402: INFO: common: yaml_file:schema.yaml loaded successfully]
+[2025-11-24 09:07:24,406: INFO: common: created directory at: artifacts]
+[2025-11-24 09:07:24,408: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-11-24 09:08:29,449: INFO: common: yaml_file:config\config.yaml loaded successfully]
+[2025-11-24 09:08:29,454: INFO: common: yaml_file:params.yaml loaded successfully]
+[2025-11-24 09:08:29,460: INFO: common: yaml_file:schema.yaml loaded successfully]
+[2025-11-24 09:08:29,464: INFO: common: created directory at: artifacts]
+[2025-11-24 09:08:29,466: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-11-24 09:08:47,842: INFO: common: yaml_file:config\config.yaml loaded successfully]
+[2025-11-24 09:08:47,848: INFO: common: yaml_file:params.yaml loaded successfully]
+[2025-11-24 09:08:47,853: INFO: common: yaml_file:schema.yaml loaded successfully]
+[2025-11-24 09:08:47,859: INFO: common: created directory at: artifacts]
+[2025-11-24 09:08:47,861: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-11-24 09:09:32,289: INFO: common: yaml_file:config\config.yaml loaded successfully]
+[2025-11-24 09:09:32,294: INFO: common: yaml_file:params.yaml loaded successfully]
+[2025-11-24 09:09:32,300: INFO: common: yaml_file:schema.yaml loaded successfully]
+[2025-11-24 09:09:32,305: INFO: common: created directory at: artifacts]
+[2025-11-24 09:09:32,305: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-11-24 09:39:20,863: INFO: main: DATA VALIDATION STAGE started]
+[2025-11-24 09:39:20,863: ERROR: main: 'DataValidationTrainingPipeline' object has no attribute 'validate_all_cols']
+Traceback (most recent call last):
+  File "D:\ML\eteds\main.py", line 21, in <module>
+    data_ingestion.validate_all_cols()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'DataValidationTrainingPipeline' object has no attribute 'validate_all_cols'
+[2025-11-24 09:40:36,701: INFO: main: DATA VALIDATION STAGE started]
+[2025-11-24 09:40:36,716: INFO: common: yaml_file:config\config.yaml loaded successfully]
+[2025-11-24 09:40:36,718: INFO: common: yaml_file:params.yaml loaded successfully]
+[2025-11-24 09:40:36,718: INFO: common: yaml_file:schema.yaml loaded successfully]
+[2025-11-24 09:40:36,718: INFO: common: created directory at: artifacts]
+[2025-11-24 09:40:36,718: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-11-24 09:40:36,744: INFO: data_validation: Validation completed , Check status !!]
+[2025-11-24 09:40:36,744: INFO: main: DATA VALIDATION STAGE ended]
+[2025-11-24 09:41:27,282: INFO: main: DATA VALIDATION STAGE started]
+[2025-11-24 09:41:27,290: INFO: common: yaml_file:config\config.yaml loaded successfully]
+[2025-11-24 09:41:27,290: INFO: common: yaml_file:params.yaml loaded successfully]
+[2025-11-24 09:41:27,295: INFO: common: yaml_file:schema.yaml loaded successfully]
+[2025-11-24 09:41:27,295: INFO: common: created directory at: artifacts]
+[2025-11-24 09:41:27,295: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-11-24 09:41:27,313: INFO: data_validation: Validation completed , Check status !!]
+[2025-11-24 09:41:27,313: INFO: main: DATA VALIDATION STAGE ended]
+[2025-11-24 11:59:21,149: INFO: common: yaml_file:config\config.yaml loaded successfully]
+[2025-11-24 11:59:21,152: INFO: common: yaml_file:params.yaml loaded successfully]
+[2025-11-24 11:59:21,156: INFO: common: yaml_file:schema.yaml loaded successfully]
+[2025-11-24 11:59:21,157: INFO: common: created directory at: artifacts]
+[2025-11-24 11:59:21,158: INFO: common: created directory at: artifacts/data_transformation]
+[2025-11-24 11:59:21,190: INFO: 307269561: Splited data into training and test sets]
+[2025-11-24 11:59:21,191: INFO: 307269561: (1199, 12)]
+[2025-11-24 11:59:21,192: INFO: 307269561: (400, 12)]
+[2025-11-24 12:25:46,335: INFO: common: yaml_file:config\config.yaml loaded successfully]
+[2025-11-24 12:25:46,338: INFO: common: yaml_file:params.yaml loaded successfully]
+[2025-11-24 12:25:46,340: INFO: common: yaml_file:schema.yaml loaded successfully]
+[2025-11-24 12:25:46,342: INFO: common: created directory at: artifacts]
+[2025-11-24 12:25:46,344: INFO: common: created directory at: artifacts/data_transformation]
+[2025-11-24 12:26:10,315: INFO: common: yaml_file:config\config.yaml loaded successfully]
+[2025-11-24 12:26:10,318: INFO: common: yaml_file:params.yaml loaded successfully]
+[2025-11-24 12:26:10,321: INFO: common: yaml_file:schema.yaml loaded successfully]
+[2025-11-24 12:26:10,323: INFO: common: created directory at: artifacts]
+[2025-11-24 12:26:10,324: INFO: common: created directory at: artifacts/data_transformation]
+[2025-11-24 12:26:53,722: INFO: common: yaml_file:config\config.yaml loaded successfully]
+[2025-11-24 12:26:53,724: INFO: common: yaml_file:params.yaml loaded successfully]
+[2025-11-24 12:26:53,727: INFO: common: yaml_file:schema.yaml loaded successfully]
+[2025-11-24 12:26:53,729: INFO: common: created directory at: artifacts]
+[2025-11-24 12:26:53,731: INFO: common: created directory at: artifacts/data_transformation]
+[2025-11-24 12:27:30,394: INFO: common: yaml_file:config\config.yaml loaded successfully]
+[2025-11-24 12:27:30,395: INFO: common: yaml_file:params.yaml loaded successfully]
+[2025-11-24 12:27:30,399: INFO: common: yaml_file:schema.yaml loaded successfully]
+[2025-11-24 12:27:30,401: INFO: common: created directory at: artifacts]
+[2025-11-24 12:27:30,402: INFO: common: created directory at: artifacts/data_transformation]
+[2025-11-24 12:28:52,977: INFO: common: yaml_file:config\config.yaml loaded successfully]
+[2025-11-24 12:28:52,979: INFO: common: yaml_file:params.yaml loaded successfully]
+[2025-11-24 12:28:52,982: INFO: common: yaml_file:schema.yaml loaded successfully]
+[2025-11-24 12:28:52,984: INFO: common: created directory at: artifacts]
+[2025-11-24 12:28:52,985: INFO: common: created directory at: artifacts/data_transformation]
+[2025-11-24 12:30:25,933: INFO: common: yaml_file:config\config.yaml loaded successfully]
+[2025-11-24 12:30:25,936: INFO: common: yaml_file:params.yaml loaded successfully]
+[2025-11-24 12:30:25,938: INFO: common: yaml_file:schema.yaml loaded successfully]
+[2025-11-24 12:30:25,940: INFO: common: created directory at: artifacts]
+[2025-11-24 12:30:25,941: INFO: common: created directory at: artifacts/data_transformation]
+[2025-11-24 12:30:25,949: INFO: 1255384534: Training set: (1279, 11), Test set: (320, 11)]
+[2025-11-24 12:30:45,678: INFO: common: yaml_file:config\config.yaml loaded successfully]
+[2025-11-24 12:30:45,680: INFO: common: yaml_file:params.yaml loaded successfully]
+[2025-11-24 12:30:45,683: INFO: common: yaml_file:schema.yaml loaded successfully]
+[2025-11-24 12:30:45,684: INFO: common: created directory at: artifacts]
+[2025-11-24 12:30:45,685: INFO: common: created directory at: artifacts/data_transformation]
+[2025-11-24 12:30:45,694: INFO: 2438239967: Training set: (1279, 11), Test set: (320, 11)]
+[2025-11-24 13:04:52,372: INFO: main: DATA TRANSFORMATION STAGE starter]
+[2025-11-24 13:06:27,311: INFO: main: DATA TRANSFORMATION STAGE started]
+[2025-11-24 13:06:49,441: INFO: main: DATA TRANSFORMATION STAGE started]
+[2025-11-24 13:06:49,460: INFO: common: yaml_file:config\config.yaml loaded successfully]
+[2025-11-24 13:06:49,460: INFO: common: yaml_file:params.yaml loaded successfully]
+[2025-11-24 13:06:49,460: INFO: common: yaml_file:schema.yaml loaded successfully]
+[2025-11-24 13:06:49,460: INFO: common: created directory at: artifacts]
+[2025-11-24 13:06:49,460: INFO: common: created directory at: artifacts/data_transformation]
+[2025-11-24 13:06:49,460: INFO: data_transformation: Training set: (1279, 11), Test set: (320, 11)]
+[2025-11-24 13:06:49,509: INFO: main: DATA TRANSFORMATION STAGE completed]
+[2025-11-24 13:52:33,298: INFO: common: yaml_file:config\config.yaml loaded successfully]
+[2025-11-24 13:52:33,300: INFO: common: yaml_file:params.yaml loaded successfully]
+[2025-11-24 13:52:33,304: INFO: common: yaml_file:schema.yaml loaded successfully]
+[2025-11-24 13:52:33,305: INFO: common: created directory at: artifacts]
+[2025-11-24 13:52:33,306: INFO: common: created directory at: artifacts/model_trainer]
+[2025-11-24 13:52:52,351: INFO: common: yaml_file:config\config.yaml loaded successfully]
+[2025-11-24 13:52:52,354: INFO: common: yaml_file:params.yaml loaded successfully]
+[2025-11-24 13:52:52,356: INFO: common: yaml_file:schema.yaml loaded successfully]
+[2025-11-24 13:52:52,358: INFO: common: created directory at: artifacts]
+[2025-11-24 13:52:52,359: INFO: common: created directory at: artifacts/model_trainer]
+[2025-11-24 13:53:14,249: INFO: common: yaml_file:config\config.yaml loaded successfully]
+[2025-11-24 13:53:14,251: INFO: common: yaml_file:params.yaml loaded successfully]
+[2025-11-24 13:53:14,254: INFO: common: yaml_file:schema.yaml loaded successfully]
+[2025-11-24 13:53:14,255: INFO: common: created directory at: artifacts]
+[2025-11-24 13:53:14,257: INFO: common: created directory at: artifacts/model_trainer]
+[2025-11-24 13:54:24,450: INFO: common: yaml_file:config\config.yaml loaded successfully]
+[2025-11-24 13:54:24,452: INFO: common: yaml_file:params.yaml loaded successfully]
+[2025-11-24 13:54:24,455: INFO: common: yaml_file:schema.yaml loaded successfully]
+[2025-11-24 13:54:24,456: INFO: common: created directory at: artifacts]
+[2025-11-24 13:54:24,458: INFO: common: created directory at: artifacts/model_trainer]
+[2025-11-24 13:54:44,364: INFO: common: yaml_file:config\config.yaml loaded successfully]
+[2025-11-24 13:54:44,366: INFO: common: yaml_file:params.yaml loaded successfully]
+[2025-11-24 13:54:44,369: INFO: common: yaml_file:schema.yaml loaded successfully]
+[2025-11-24 13:54:44,371: INFO: common: created directory at: artifacts]
+[2025-11-24 13:54:44,373: INFO: common: created directory at: artifacts/model_trainer]
+[2025-11-24 14:01:37,445: INFO: common: yaml_file:config\config.yaml loaded successfully]
+[2025-11-24 14:01:37,447: INFO: common: yaml_file:params.yaml loaded successfully]
+[2025-11-24 14:01:37,450: INFO: common: yaml_file:schema.yaml loaded successfully]
+[2025-11-24 14:01:37,452: INFO: common: created directory at: artifacts]
+[2025-11-24 14:01:37,453: INFO: common: created directory at: artifacts/model_trainer]
+[2025-11-24 14:02:39,133: INFO: common: yaml_file:config\config.yaml loaded successfully]
+[2025-11-24 14:02:39,134: INFO: common: yaml_file:params.yaml loaded successfully]
+[2025-11-24 14:02:39,138: INFO: common: yaml_file:schema.yaml loaded successfully]
+[2025-11-24 14:02:39,140: INFO: common: created directory at: artifacts]
+[2025-11-24 14:02:39,141: INFO: common: created directory at: artifacts/model_trainer]
+[2025-11-24 14:02:51,995: INFO: common: yaml_file:config\config.yaml loaded successfully]
+[2025-11-24 14:02:51,997: INFO: common: yaml_file:params.yaml loaded successfully]
+[2025-11-24 14:02:52,000: INFO: common: yaml_file:schema.yaml loaded successfully]
+[2025-11-24 14:02:52,001: INFO: common: created directory at: artifacts]
+[2025-11-24 14:02:52,003: INFO: common: created directory at: artifacts/model_trainer]
+[2025-11-24 14:03:25,368: INFO: common: yaml_file:config\config.yaml loaded successfully]
+[2025-11-24 14:03:25,370: INFO: common: yaml_file:params.yaml loaded successfully]
+[2025-11-24 14:03:25,374: INFO: common: yaml_file:schema.yaml loaded successfully]
+[2025-11-24 14:03:25,376: INFO: common: created directory at: artifacts]
+[2025-11-24 14:03:25,377: INFO: common: created directory at: artifacts/model_trainer]
+[2025-11-24 14:24:13,379: ERROR: manager: No such comm target registered: jupyter.widget.control]
+[2025-11-24 14:24:13,379: WARNING: base_comm: No such comm: 6d4a9447-e3e6-451a-a688-0787bd34bc29]
+[2025-11-24 14:39:04,776: INFO: main: MODEL TRAINING STAGE started]
+[2025-11-24 14:39:04,792: INFO: common: yaml_file:config\config.yaml loaded successfully]
+[2025-11-24 14:39:04,802: INFO: common: yaml_file:params.yaml loaded successfully]
+[2025-11-24 14:39:04,814: INFO: common: yaml_file:schema.yaml loaded successfully]
+[2025-11-24 14:39:04,814: INFO: common: created directory at: artifacts]
+[2025-11-24 14:39:04,815: INFO: common: created directory at: artifacts/model_trainer]
+[2025-11-24 14:39:04,879: INFO: main: MODEL TRAINING STAGE completed]
